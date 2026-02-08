@@ -21,14 +21,13 @@ This script checks the status of all Proxmox containers and automatically starts
 
 ## Installation
 
-1. Download the script:
+1. Clone the repository:
 ```bash
-wget https://your-repo/proxmox_container.sh
-# or
-curl -O https://your-repo/proxmox_container.sh
+git clone https://github.com/mid9nytecrane/proxmox-auto-start-LXC-containers.git
+cd proxmox-auto-start-LXC-containers
 ```
 
-2. Make it executable:
+2. Make the script executable:
 ```bash
 chmod +x proxmox_container.sh
 ```
